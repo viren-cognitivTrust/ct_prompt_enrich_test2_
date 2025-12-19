@@ -1,0 +1,11 @@
+node_modules/
+.env
+uploads/
+*.log
+.DS_Store
+client/build/
+client/node_modules/
+*.pem
+*.key
+*.crt
+
